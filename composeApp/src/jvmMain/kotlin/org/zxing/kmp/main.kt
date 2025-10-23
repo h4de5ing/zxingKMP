@@ -6,7 +6,7 @@ import androidx.compose.ui.window.application
 fun main() = application {
     Window(
         onCloseRequest = ::exitApplication,
-        title = "ZXingKMP",
+        title = "二维码生成器",
     ) {
         App()
     }
